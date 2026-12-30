@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Scanlipi</title>
+  <style>
+    :root { --bg:#f4f6fa; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0; --accent:#0d9488; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; padding:24px 16px; }
+    .wrap { max-width: 820px; margin: 0 auto; background:var(--card); border:1px solid var(--border); border-radius:20px; padding:32px; box-shadow:0 8px 24px rgba(15,23,42,0.05); }
+    .badge { display:inline-block; background:#ecfdf5; color:#047857; border:1px solid #a7f3d0; font-weight:700; font-size:12px; padding:4px 12px; border-radius:999px; margin-bottom:12px; }
+    h1 { margin:0 0 6px; font-size:28px; }
+    .meta { color:var(--muted); font-size:14px; margin-bottom:24px; }
+    h2 { font-size:18px; margin-top:28px; margin-bottom:8px; color:var(--ink); border-bottom:1px solid var(--border); padding-bottom:6px; }
+    p, li { color:#334155; font-size:15px; }
+    ul { padding-left:20px; }
+    .summary { background:#f8fafc; border:1px solid var(--border); border-radius:14px; padding:16px 18px; margin:18px 0; }
+    footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">100% On-Device • Works Offline</span>
+    <h1>Privacy Policy — Scanlipi</h1>
+    <div class="meta">Effective Date: December 30, 2026 &nbsp;•&nbsp; Package: <code>com.scanlipi.app</code></div>
+
+    <div class="summary">
+      <strong>Plain-Language Summary:</strong> Scanlipi processes your documents <strong>directly on your Android device</strong>. Scanning, viewing, PDF editing, Word/Excel/PowerPoint conversion, e-signatures, password locking, photo tools and English voice-to-PDF all run offline without uploading your files. Standard Android network access (<code>INTERNET</code>) is declared only for future optional services or ads, never to upload your documents. Bangla voice typing is the one exception to on-device processing: only after you agree, your phone's own speech service (usually Google) listens, and it may use the internet.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p><strong>None.</strong> Scanlipi does not require registration, does not include advertising or analytics SDKs, and does not collect, sell or share personal data. Your files, scans, signatures and optional profile stay in storage on your device.</p>
+
+    <h2>2. Permissions &amp; Why They Are Requested</h2>
+    <p>Scanlipi requests permissions strictly on demand when you use the corresponding feature:</p>
+    <ul>
+      <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used only when you launch the in-app Document Scanner, Book Scanner, ID/NID Card Scanner, Table-to-Excel Scanner, Smart Erase capture, or QR &amp; Barcode Scanner. Camera frames are processed locally in RAM and never transmitted.</li>
+      <li><strong>Microphone (<code>android.permission.RECORD_AUDIO</code>):</strong> Used only when you actively record inside <em>Voice to PDF</em>. English speech is transcribed by a model inside the app. Bangla speech is transcribed by your phone: by its on-device model where there is one, otherwise, and only after you agree, by its speech service, whose provider's privacy policy then applies.</li>
+      <li><strong>All Files Access (<code>android.permission.MANAGE_EXTERNAL_STORAGE</code> — Optional):</strong> Scanlipi is a multi-format offline document reader, editor, and file workspace. This optional permission allows the <em>Files Vault</em> to discover, organize, open, edit, and convert local PDF, Word (<code>.doc/.docx</code>), Excel (<code>.xls/.xlsx/.csv</code>), PowerPoint (<code>.ppt/.pptx</code>), and text files across device folders. A prominent disclosure is shown before opening system settings; you may decline this permission and still open individual files at any time using Android's system file picker (<em>Browse</em>).</li>
+      <li><strong>Android Photo Picker:</strong> Selecting gallery images for scanning, passport photo sizing, background removal, or image-to-PDF conversion uses Android's privacy-preserving system Photo Picker without requesting broad media library permissions.</li>
+    </ul>
+
+    <h2>3. On-Device AI &amp; Machine Learning Processing</h2>
+    <p>Features such as OCR Text Recognition, Table-to-Excel extraction, Smart Erase, Background Removal, Face Alignment for Passport Photos, and Voice-to-PDF transcription run locally on your device using Google ML Kit / LiteRT and Vosk offline models. The models for text, faces, speech and background removal are part of the app. On devices with Google Play Services, an additional background-removal model may be fetched by Google Play Services; your pictures are not sent. Because automated recognition can occasionally make mistakes, please review extracted text and numeric values before official submission.</p>
+
+    <h2>4. Data Security &amp; Backups</h2>
+    <ul>
+      <li>Scanlipi disables Android automatic cloud backup (<code>android:allowBackup="false"</code>) so sensitive scanned IDs, signatures, and password-protected PDFs are not silently uploaded to cloud backup services.</li>
+      <li>Password-locked PDFs are encrypted locally on your device using AES-128 or AES-256 encryption.</li>
+      <li>Saved E-Signatures and app vault files can be deleted by you at any time inside the app or by uninstalling the app.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Scanlipi is a general productivity tool intended for users aged 13 and above and does not knowingly collect personal information from children.</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>If future versions introduce optional cloud or online features, this Privacy Policy will be updated before release with clear notice inside the app.</p>
+
+    <h2>7. Contact</h2>
+    <p>For privacy questions or support, please contact the developer via email at <a href="mailto:mohiuddinmahadi08@gmail.com">mohiuddinmahadi08@gmail.com</a>.</p>
+
+    <footer>
+      &copy; 2026 Scanlipi. All document processing occurs offline on your device.
+    </footer>
+  </main>
+</body>
+</html>
